@@ -1,0 +1,6 @@
+import{j as e}from"./framework-CZBUWBP2.js";import{c as o,B as n,P as l}from"./index-DzeDYCIt.js";/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const x=[["path",{d:"M10.7 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v4.1",key:"1bw5m7"}],["path",{d:"m21 21-1.9-1.9",key:"1g2n9r"}],["circle",{cx:"17",cy:"17",r:"3",key:"18b49y"}]],i=o("folder-search",x),b=({icon:r,title:a,description:c,actionLabel:t,onAction:s,className:d=""})=>e.jsxs("div",{className:`rounded-2xl bg-white/[0.02] border border-dashed border-white/10 p-8 sm:p-12 flex flex-col items-center justify-center text-center ${d}`,children:[e.jsx("div",{className:"w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 mb-4",children:r||e.jsx(i,{className:"w-6 h-6 text-slate-400"})}),e.jsx("h3",{className:"font-hud font-bold text-sm text-white tracking-wider uppercase mb-1",children:a}),e.jsx("p",{className:"font-mono text-xs text-slate-400 max-w-sm mb-6 leading-relaxed",children:c}),t&&s&&e.jsx(n,{variant:"secondary",size:"sm",onClick:s,icon:e.jsx(l,{className:"w-3.5 h-3.5 text-cyan-400"}),className:"border-white/10 hover:border-cyan-500/40 text-xs",children:t})]});export{b as E};

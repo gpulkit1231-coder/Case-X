@@ -1,0 +1,1 @@
+const o=(e,t="locale")=>{if(!e)return"Not recorded";const r=new Date(e);return Number.isNaN(r.getTime())?e:t==="iso"?`${r.toISOString().replace("T"," ").replace(/\.\d{3}Z$/,"")} UTC`:r.toLocaleString()};export{o as f};
